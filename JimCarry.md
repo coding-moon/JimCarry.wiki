@@ -1,4 +1,4 @@
-Welcome to the JimCarry wiki!
+
 # 관리자페이지
 
 ### ✔️ 회원관리 
